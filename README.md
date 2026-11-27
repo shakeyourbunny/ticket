@@ -1,3 +1,8 @@
+> **This fork is no longer maintained.** It continues as a Python rewrite:
+> https://github.com/sjaandi-project/python-ticket
+>
+> The original bash version lives upstream at https://github.com/wedow/ticket.
+
 # ticket
 
 The git-backed issue tracker for AI agents. Rooted in the Unix Philosophy, `tk` is inspired by Joe Armstrong's [Minimal Viable Program](https://joearms.github.io/published/2014-06-25-minimal-viable-program.html) with additional quality of life features for managing and querying against complex issue dependency graphs.
